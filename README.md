@@ -1,4 +1,4 @@
-# ml-zoomcamp-2026
+﻿# ml-zoomcamp-2026
 
 Homework for Machine Learning Zoomcamp 2026 (DataTalks.Club).
 
@@ -11,4 +11,5 @@ Data: pinned releases from the course repo, read straight from the raw URL.
 - hw05 — deployment, uv lockfile, fastapi service, docker container
 - hw06 — trees, random forest tuning, feature importance, xgboost eta
 - hw08 — deep learning, small cnn in pytorch for curly vs straight hair, augmentation
+- hw09 — serverless, onnx runtime inference, lambda handler in a local container
 - midterm — student dropout early warning: xgboost, fastapi, docker, kubernetes (kind)
